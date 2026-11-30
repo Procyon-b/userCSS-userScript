@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261127.0423
-! Last modified: Fri, 27 Nov 2026 04:23:19 GMT
-! Original file date: 2026-11-24T12:59:56Z
+! Version: 20261130.2135
+! Last modified: Mon, 30 Nov 2026 21:35:33 GMT
+! Original file date: 2026-11-30T08:33:29Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -1632,6 +1632,8 @@ startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aimode.google.
 startpage.com###main div.image-container .image-quick-details > span:has-text(aimode.google.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aimode.googleapis.com"], [href*="//aimode.googleapis.com"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(aimode.googleapis.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
+startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aimodeling.com"], [href*="//aimodeling.com"]):upward(.result):remove()
+startpage.com###main div.image-container .image-quick-details > span:has-text(aimodeling.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aipassportphotos.com"], [href*="//aipassportphotos.com"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(aipassportphotos.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aipictors.com"], [href*="//aipictors.com"]):upward(.result):remove()
@@ -2428,6 +2430,8 @@ startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".linuxkernel.co
 startpage.com###main div.image-container .image-quick-details > span:has-text(linuxkernel.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".linuxlearncmd.com"], [href*="//linuxlearncmd.com"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(linuxlearncmd.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
+startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".linuxsecurity.com"], [href*="//linuxsecurity.com"]):upward(.result):remove()
+startpage.com###main div.image-container .image-quick-details > span:has-text(linuxsecurity.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".linuxstans.com"], [href*="//linuxstans.com"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(linuxstans.com):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".linuxtechlab.com"], [href*="//linuxtechlab.com"]):upward(.result):remove()
@@ -3470,6 +3474,8 @@ startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aichatonline.o
 startpage.com###main div.image-container .image-quick-details > span:has-text(aichatonline.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aimodels.org"], [href*="//aimodels.org"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(aimodels.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
+startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".aznet.neocities.org"], [href*="//aznet.neocities.org"]):upward(.result):remove()
+startpage.com###main div.image-container .image-quick-details > span:has-text(aznet.neocities.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".bikehike.org"], [href*="//bikehike.org"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(bikehike.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".cambridgeanalytica.org"], [href*="//cambridgeanalytica.org"]):upward(.result):remove()
@@ -3552,6 +3558,8 @@ startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".swapface.org"]
 startpage.com###main div.image-container .image-quick-details > span:has-text(swapface.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".theconsideredman.org"], [href*="//theconsideredman.org"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(theconsideredman.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
+startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".theflags.org"], [href*="//theflags.org"]):upward(.result):remove()
+startpage.com###main div.image-container .image-quick-details > span:has-text(theflags.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".thelawdictionary.org"], [href*="//thelawdictionary.org"]):upward(.result):remove()
 startpage.com###main div.image-container .image-quick-details > span:has-text(thelawdictionary.org):upward(.image-container):style(opacity: 0 !important; pointer-events: none;)
 startpage.com###main div.result a:is(.zReHs, .LBcIee):is([href*=".tmuxcheatsheet.org"], [href*="//tmuxcheatsheet.org"]):upward(.result):remove()

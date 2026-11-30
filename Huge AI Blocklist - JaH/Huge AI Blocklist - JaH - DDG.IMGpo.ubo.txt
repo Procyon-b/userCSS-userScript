@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261127.0423
-! Last modified: Fri, 27 Nov 2026 04:23:19 GMT
-! Original file date: 2026-11-24T12:59:56Z
+! Version: 20261130.2135
+! Last modified: Mon, 30 Nov 2026 21:35:33 GMT
+! Original file date: 2026-11-30T08:33:29Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -1612,6 +1612,8 @@ duckduckgo.com##li[data-layout="organic"] a:is([href*=".aimode.google.com"], [hr
 duckduckgo.com##li > figure a:is([href*=".aimode.google.com"], [href*="//aimode.google.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".aimode.googleapis.com"], [href*="//aimode.googleapis.com"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".aimode.googleapis.com"], [href*="//aimode.googleapis.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
+duckduckgo.com##li[data-layout="organic"] a:is([href*=".aimodeling.com"], [href*="//aimodeling.com"]):upward(li):remove()
+duckduckgo.com##li > figure a:is([href*=".aimodeling.com"], [href*="//aimodeling.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".aipassportphotos.com"], [href*="//aipassportphotos.com"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".aipassportphotos.com"], [href*="//aipassportphotos.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".aipictors.com"], [href*="//aipictors.com"]):upward(li):remove()
@@ -2408,6 +2410,8 @@ duckduckgo.com##li[data-layout="organic"] a:is([href*=".linuxkernel.com"], [href
 duckduckgo.com##li > figure a:is([href*=".linuxkernel.com"], [href*="//linuxkernel.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".linuxlearncmd.com"], [href*="//linuxlearncmd.com"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".linuxlearncmd.com"], [href*="//linuxlearncmd.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
+duckduckgo.com##li[data-layout="organic"] a:is([href*=".linuxsecurity.com"], [href*="//linuxsecurity.com"]):upward(li):remove()
+duckduckgo.com##li > figure a:is([href*=".linuxsecurity.com"], [href*="//linuxsecurity.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".linuxstans.com"], [href*="//linuxstans.com"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".linuxstans.com"], [href*="//linuxstans.com"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".linuxtechlab.com"], [href*="//linuxtechlab.com"]):upward(li):remove()
@@ -3450,6 +3454,8 @@ duckduckgo.com##li[data-layout="organic"] a:is([href*=".aichatonline.org"], [hre
 duckduckgo.com##li > figure a:is([href*=".aichatonline.org"], [href*="//aichatonline.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".aimodels.org"], [href*="//aimodels.org"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".aimodels.org"], [href*="//aimodels.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
+duckduckgo.com##li[data-layout="organic"] a:is([href*=".aznet.neocities.org"], [href*="//aznet.neocities.org"]):upward(li):remove()
+duckduckgo.com##li > figure a:is([href*=".aznet.neocities.org"], [href*="//aznet.neocities.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".bikehike.org"], [href*="//bikehike.org"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".bikehike.org"], [href*="//bikehike.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".cambridgeanalytica.org"], [href*="//cambridgeanalytica.org"]):upward(li):remove()
@@ -3532,6 +3538,8 @@ duckduckgo.com##li[data-layout="organic"] a:is([href*=".swapface.org"], [href*="
 duckduckgo.com##li > figure a:is([href*=".swapface.org"], [href*="//swapface.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".theconsideredman.org"], [href*="//theconsideredman.org"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".theconsideredman.org"], [href*="//theconsideredman.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
+duckduckgo.com##li[data-layout="organic"] a:is([href*=".theflags.org"], [href*="//theflags.org"]):upward(li):remove()
+duckduckgo.com##li > figure a:is([href*=".theflags.org"], [href*="//theflags.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".thelawdictionary.org"], [href*="//thelawdictionary.org"]):upward(li):remove()
 duckduckgo.com##li > figure a:is([href*=".thelawdictionary.org"], [href*="//thelawdictionary.org"]):upward(li):style(opacity: 0 !important; pointer-events: none;)
 duckduckgo.com##li[data-layout="organic"] a:is([href*=".tmuxcheatsheet.org"], [href*="//tmuxcheatsheet.org"]):upward(li):remove()

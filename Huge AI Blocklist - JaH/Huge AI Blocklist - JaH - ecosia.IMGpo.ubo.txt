@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261127.0423
-! Last modified: Fri, 27 Nov 2026 04:23:19 GMT
-! Original file date: 2026-11-24T12:59:56Z
+! Version: 20261130.2135
+! Last modified: Mon, 30 Nov 2026 21:35:33 GMT
+! Original file date: 2026-11-30T08:33:29Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -1632,6 +1632,8 @@ ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aimode.google.com"], [href*="//aimode.google.com"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".aimode.googleapis.com"], [href*="//aimode.googleapis.com"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aimode.googleapis.com"], [href*="//aimode.googleapis.com"]):upward(article):style( opacity: 0; pointer-events: none; )
+ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".aimodeling.com"], [href*="//aimodeling.com"]):upward(article):remove()
+ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aimodeling.com"], [href*="//aimodeling.com"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".aipassportphotos.com"], [href*="//aipassportphotos.com"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aipassportphotos.com"], [href*="//aipassportphotos.com"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".aipictors.com"], [href*="//aipictors.com"]):upward(article):remove()
@@ -2428,6 +2430,8 @@ ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".linuxkernel.com"], [href*="//linuxkernel.com"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".linuxlearncmd.com"], [href*="//linuxlearncmd.com"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".linuxlearncmd.com"], [href*="//linuxlearncmd.com"]):upward(article):style( opacity: 0; pointer-events: none; )
+ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".linuxsecurity.com"], [href*="//linuxsecurity.com"]):upward(article):remove()
+ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".linuxsecurity.com"], [href*="//linuxsecurity.com"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".linuxstans.com"], [href*="//linuxstans.com"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".linuxstans.com"], [href*="//linuxstans.com"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".linuxtechlab.com"], [href*="//linuxtechlab.com"]):upward(article):remove()
@@ -3470,6 +3474,8 @@ ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aichatonline.org"], [href*="//aichatonline.org"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".aimodels.org"], [href*="//aimodels.org"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aimodels.org"], [href*="//aimodels.org"]):upward(article):style( opacity: 0; pointer-events: none; )
+ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".aznet.neocities.org"], [href*="//aznet.neocities.org"]):upward(article):remove()
+ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".aznet.neocities.org"], [href*="//aznet.neocities.org"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".bikehike.org"], [href*="//bikehike.org"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".bikehike.org"], [href*="//bikehike.org"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".cambridgeanalytica.org"], [href*="//cambridgeanalytica.org"]):upward(article):remove()
@@ -3552,6 +3558,8 @@ ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".swapface.org"], [href*="//swapface.org"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".theconsideredman.org"], [href*="//theconsideredman.org"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".theconsideredman.org"], [href*="//theconsideredman.org"]):upward(article):style( opacity: 0; pointer-events: none; )
+ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".theflags.org"], [href*="//theflags.org"]):upward(article):remove()
+ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".theflags.org"], [href*="//theflags.org"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".thelawdictionary.org"], [href*="//thelawdictionary.org"]):upward(article):remove()
 ecosia.org##section.images__results article a:is(.image-result__link,.image-result__details-link):is(.zReHs, .LBcIee):is([href*=".thelawdictionary.org"], [href*="//thelawdictionary.org"]):upward(article):style( opacity: 0; pointer-events: none; )
 ecosia.org##div[data-test-id="mainline-result-web"] > article .result__title > a.result__link:is(.zReHs, .LBcIee):is([href*=".tmuxcheatsheet.org"], [href*="//tmuxcheatsheet.org"]):upward(article):remove()
