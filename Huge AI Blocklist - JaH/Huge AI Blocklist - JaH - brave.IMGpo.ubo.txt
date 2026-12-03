@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261130.2135
-! Last modified: Mon, 30 Nov 2026 21:35:33 GMT
-! Original file date: 2026-11-30T08:33:29Z
+! Version: 20261203.1756
+! Last modified: Thu, 03 Dec 2026 17:56:06 GMT
+! Original file date: 2026-12-01T17:41:27Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -3076,6 +3076,8 @@ search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".unixmen.
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(unixmen.com):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".updatebirthday.com"], [href*="//updatebirthday.com"]):upward(.snippet):remove()
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(updatebirthday.com):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
+search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".usecarly.com"], [href*="//usecarly.com"]):upward(.snippet):remove()
+search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(usecarly.com):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".usefulbs.com"], [href*="//usefulbs.com"]):upward(.snippet):remove()
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(usefulbs.com):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".vana.com"], [href*="//vana.com"]):upward(.snippet):remove()
