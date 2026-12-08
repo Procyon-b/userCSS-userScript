@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261203.1756
-! Last modified: Thu, 03 Dec 2026 17:56:06 GMT
-! Original file date: 2026-12-01T17:41:27Z
+! Version: 20261208.0234
+! Last modified: Tue, 08 Dec 2026 02:34:09 GMT
+! Original file date: 2026-12-04T09:56:18Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -1694,6 +1694,7 @@ duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".bibles
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".bigshadows.net"], [href*="//bigshadows.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".blog.onelitefeather.net"], [href*="//blog.onelitefeather.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".braundress.net"], [href*="//braundress.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
+duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".ccm.net"], [href*="//ccm.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".clothoff.net"], [href*="//clothoff.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".cloudenglish.net"], [href*="//cloudenglish.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".codeease.net"], [href*="//codeease.net"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
@@ -2618,6 +2619,7 @@ duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtub
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@OlivioSarikas"], [href*="//youtube.com/@OlivioSarikas"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@SHAD_AI"], [href*="//youtube.com/@SHAD_AI"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@TheDebugZone"], [href*="//youtube.com/@TheDebugZone"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
+duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@Transit_Tube"], [href*="//youtube.com/@Transit_Tube"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@WealthDecodedTele"], [href*="//youtube.com/@WealthDecodedTele"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@alkaid-art"], [href*="//youtube.com/@alkaid-art"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)
 duckduckgo.com##:is(li[data-layout="organic"], li > figure) a:is([href*=".youtube.com/@enigmatic_e"], [href*="//youtube.com/@enigmatic_e"]):upward(li):style(opacity: .4 !important; outline: 2px solid red;)

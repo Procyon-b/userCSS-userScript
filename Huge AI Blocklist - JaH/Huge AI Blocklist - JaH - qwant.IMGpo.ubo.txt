@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261203.1756
-! Last modified: Thu, 03 Dec 2026 17:56:06 GMT
-! Original file date: 2026-12-01T17:41:27Z
+! Version: 20261208.0234
+! Last modified: Tue, 08 Dec 2026 02:34:09 GMT
+! Original file date: 2026-12-04T09:56:18Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -3362,6 +3362,8 @@ qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="blog.onelite
 qwant.com##div[data-testid="images"] div.i3XL2.xM17T div.vSaqU:has-text(blog.onelitefeather.net):upward(div.i3XL2.xM17T):style( opacity: 0; pointer-events: none; )
 qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="braundress.net"]:upward(1):remove()
 qwant.com##div[data-testid="images"] div.i3XL2.xM17T div.vSaqU:has-text(braundress.net):upward(div.i3XL2.xM17T):style( opacity: 0; pointer-events: none; )
+qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="ccm.net"]:upward(1):remove()
+qwant.com##div[data-testid="images"] div.i3XL2.xM17T div.vSaqU:has-text(ccm.net):upward(div.i3XL2.xM17T):style( opacity: 0; pointer-events: none; )
 qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="clothoff.net"]:upward(1):remove()
 qwant.com##div[data-testid="images"] div.i3XL2.xM17T div.vSaqU:has-text(clothoff.net):upward(div.i3XL2.xM17T):style( opacity: 0; pointer-events: none; )
 qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="cloudenglish.net"]:upward(1):remove()
@@ -5204,6 +5206,8 @@ qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="youtube.com/
 qwant.com##div[data-testid="images"] div.i3XL2.xM17T > a[data-page-url*="youtube.com/@SHAD_AI"]:upward(1):style( opacity: 0; pointer-events: none; )
 qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="youtube.com/@TheDebugZone"]:upward(1):remove()
 qwant.com##div[data-testid="images"] div.i3XL2.xM17T > a[data-page-url*="youtube.com/@TheDebugZone"]:upward(1):style( opacity: 0; pointer-events: none; )
+qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="youtube.com/@Transit_Tube"]:upward(1):remove()
+qwant.com##div[data-testid="images"] div.i3XL2.xM17T > a[data-page-url*="youtube.com/@Transit_Tube"]:upward(1):style( opacity: 0; pointer-events: none; )
 qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="youtube.com/@WealthDecodedTele"]:upward(1):remove()
 qwant.com##div[data-testid="images"] div.i3XL2.xM17T > a[data-page-url*="youtube.com/@WealthDecodedTele"]:upward(1):style( opacity: 0; pointer-events: none; )
 qwant.com##div[data-testid="sectionWeb"] > div > div > div[domain*="youtube.com/@alkaid-art"]:upward(1):remove()

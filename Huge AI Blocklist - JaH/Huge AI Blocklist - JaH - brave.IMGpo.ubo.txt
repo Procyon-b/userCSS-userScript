@@ -3,9 +3,9 @@
 ! Description: A huge blocklist of sites that contain AI generated content for uBlock Origin.
 ! Original homepage: https://codeberg.org/just_a_husk/uBlockOrigin-AI-Blocklist/
 
-! Version: 20261203.1756
-! Last modified: Thu, 03 Dec 2026 17:56:06 GMT
-! Original file date: 2026-12-01T17:41:27Z
+! Version: 20261208.0234
+! Last modified: Tue, 08 Dec 2026 02:34:09 GMT
+! Original file date: 2026-12-04T09:56:18Z
 
 ! Homepage: https://github.com/Procyon-b/userCSS-userScript
 
@@ -3362,6 +3362,8 @@ search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".blog.one
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(blog.onelitefeather.net):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".braundress.net"], [href*="//braundress.net"]):upward(.snippet):remove()
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(braundress.net):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
+search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".ccm.net"], [href*="//ccm.net"]):upward(.snippet):remove()
+search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(ccm.net):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".clothoff.net"], [href*="//clothoff.net"]):upward(.snippet):remove()
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(clothoff.net):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".cloudenglish.net"], [href*="//cloudenglish.net"]):upward(.snippet):remove()
@@ -5204,6 +5206,8 @@ search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".youtube.
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(youtube.com/@SHAD_AI):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".youtube.com/@TheDebugZone"], [href*="//youtube.com/@TheDebugZone"]):upward(.snippet):remove()
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(youtube.com/@TheDebugZone):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
+search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".youtube.com/@Transit_Tube"], [href*="//youtube.com/@Transit_Tube"]):upward(.snippet):remove()
+search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(youtube.com/@Transit_Tube):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".youtube.com/@WealthDecodedTele"], [href*="//youtube.com/@WealthDecodedTele"]):upward(.snippet):remove()
 search.brave.com##div.images-layout-wrapper .image-result .image-metadata-source:has-text(youtube.com/@WealthDecodedTele):upward(.image-result):style(opacity: 0 !important; pointer-events: none;)
 search.brave.com###results > .snippet a:is(.zReHs, .LBcIee):is([href*=".youtube.com/@alkaid-art"], [href*="//youtube.com/@alkaid-art"]):upward(.snippet):remove()
